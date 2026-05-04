@@ -1,0 +1,100 @@
+🔷 ✅ Part 1: Create GitHub Account
+
+👉 Go to: https://github.com
+
+Click Sign Up
+Enter:
+Email
+Username
+Password
+Verify email
+Account created ✅
+
+👉 Platform: GitHub
+
+🔷 ✅ Part 2: Create Repository
+Login to GitHub
+Click “+” → New repository
+Enter:
+Repository name (e.g., my-project)
+Select:
+Public
+Click Create repository
+🔷 ✅ Part 3: Install Git
+
+👉 Download from: https://git-scm.com
+
+👉 Tool: Git
+
+🔷 ✅ Part 4: Git Commands (IMPORTANT)
+
+Open Command Prompt / Terminal in your project folder
+
+🔹 Step 1: Initialize Git
+git init
+
+👉 Creates a local repository
+
+🔹 Step 2: Add Files
+git add .
+
+👉 Adds all files
+
+🔹 Step 3: Commit Files
+git commit -m "first commit"
+
+👉 Saves changes
+
+🔹 Step 4: Connect to GitHub
+git remote add origin https://github.com/your-username/my-project.git
+
+👉 Links local repo to GitHub
+
+🔹 Step 5: Push Code
+git push -u origin main
+
+👉 Uploads code to GitHub
+
+🔷 🧠 Simple Theory (Viva Ready)
+
+👉 Git is a version control system used to track changes in code.
+👉 GitHub is an online platform to store and manage repositories.
+
+👉 Repository = storage location for code
+
+🎤 Viva Questions + Answers
+1. What is Git?
+
+👉 A tool used to track code changes.
+
+2. What is GitHub?
+
+👉 A cloud platform to store Git repositories.
+
+3. What is repository?
+
+👉 A folder where project files are stored.
+
+4. What is commit?
+
+👉 Saving changes in Git.
+
+5. What is push?
+
+👉 Uploading code to GitHub.
+
+6. Difference between Git and GitHub?
+
+👉
+
+Git → tool
+GitHub → platform
+🎯 One-Line Exam Answer
+
+👉 Git is used for version control and GitHub is used to store and manage repositories online.
+
+🔥 Pro Tip (Exam)
+
+If something fails:
+
+git branch -M main

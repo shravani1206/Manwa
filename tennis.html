@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Tennis</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar { background-color: #0b132b; }
+
+    .header {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf') center/cover no-repeat;
+    }
+
+    .card {
+      background-color: #10ccdd;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover { transform: scale(1.05); }
+
+    .btn-custom {
+      background-color: #5bc0be;
+      color: black;
+      border: none;
+    }
+
+    .section { padding: 40px 15px; }
+
+    footer {
+      background-color: #151514;
+      text-align: center;
+      padding: 15px;
+    }
+
+    img {
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">🎾 Tennis World</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#players">Players</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rules">Rules</a></li>
+        <li class="nav-item"><a class="nav-link" href="#slam">Grand Slams</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="header">
+  <h1>All About Tennis</h1>
+  <p>Players • Rules • Grand Slam Schedule</p>
+</div>
+
+<!-- Players -->
+<div class="container section" id="players">
+  <h2 class="text-center mb-4">Famous Players</h2>
+  <div class="row g-4">
+
+    <!-- Federer -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card p-3 text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Roger_Federer_2012.jpg" class="img-fluid rounded" alt="Roger Federer">
+        <h4 class="mt-2">Roger Federer</h4>
+        <button class="btn btn-custom" onclick="show('Roger Federer: 20 Grand Slam Titles, Known for elegance and precision')">View Achievements</button>
+      </div>
+    </div>
+
+    <!-- Nadal -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card p-3 text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Rafael_Nadal_2011.jpg" class="img-fluid rounded" alt="Rafael Nadal">
+        <h4 class="mt-2">Rafael Nadal</h4>
+        <button class="btn btn-custom" onclick="show('Rafael Nadal: 22 Grand Slam Titles, King of Clay')">View Achievements</button>
+      </div>
+    </div>
+
+    <!-- Djokovic -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card p-3 text-center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Novak_Djokovic_2011.jpg" class="img-fluid rounded" alt="Novak Djokovic">
+        <h4 class="mt-2">Novak Djokovic</h4>
+        <button class="btn btn-custom" onclick="show('Novak Djokovic: 24 Grand Slam Titles, Record holder')">View Achievements</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div id="output" class="mt-4 text-center"></div>
+</div>
+
+<!-- Rules -->
+<div class="container section" id="rules">
+  <h2 class="text-center">Rules of Tennis</h2>
+  <button class="btn btn-custom mb-3" onclick="toggleRules()">Show/Hide Rules</button>
+  <ul id="rulesList" style="display:none;">
+    <li>Match starts with a serve.</li>
+    <li>Scoring: 15, 30, 40, Game.</li>
+    <li>Ball must stay within court boundaries.</li>
+    <li>Matches are divided into sets.</li>
+  </ul>
+</div>
+
+<!-- Grand Slams -->
+<div class="container section" id="slam">
+  <h2 class="text-center">Grand Slam Schedule</h2>
+  <table class="table table-dark table-striped text-center">
+    <tr><th>Tournament</th><th>Country</th><th>Month</th></tr>
+    <tr><td>Australian Open</td><td>Australia</td><td>January</td></tr>
+    <tr><td>French Open</td><td>France</td><td>May</td></tr>
+    <tr><td>Wimbledon</td><td>UK</td><td>July</td></tr>
+    <tr><td>US Open</td><td>USA</td><td>August</td></tr>
+  </table>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 All About Tennis | Responsive Design</p>
+</footer>
+
+<!-- JS -->
+<script>
+  function show(text) {
+    document.getElementById("output").innerHTML = `<h4>${text}</h4>`;
+  }
+
+  function toggleRules() {
+    let rules = document.getElementById("rulesList");
+    if (rules.style.display === "none") {
+      rules.style.display = "block";
+    } else {
+      rules.style.display = "none";
+    }
+  }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+<!--
+Good — this is exactly what examiners love to ask after a web practical like this. I’ll give you **high-probability viva questions with crisp answers** so you can confidently answer.
+
+---
+
+# 🎾 Viva Questions for “All About Tennis Webpage”
+
+## 🔹 Basic Questions (Very Common)
+
+### 1. What is Bootstrap?
+
+Bootstrap is a **front-end framework** used to design responsive and mobile-friendly websites quickly using predefined CSS classes and components.
+
+---
+
+### 2. What is responsive web design?
+
+Responsive design ensures that a webpage **adapts to different screen sizes** like mobile, tablet, and desktop using flexible layouts and media queries.
+
+---
+
+### 3. What is the purpose of viewport meta tag?
+
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+It ensures the webpage **scales correctly on mobile devices**.
+
+---
+
+### 4. What is a Navbar?
+
+Navbar is a **navigation bar** used to link different sections/pages of a website.
+
+---
+
+### 5. What is a container in Bootstrap?
+
+A container is used to **wrap content and provide proper spacing and alignment**.
+
+---
+
+## 🔹 HTML & CSS Questions
+
+### 6. Difference between class and id?
+
+* `class` → used for multiple elements
+* `id` → unique for one element
+
+---
+
+### 7. What is Flexbox / Grid (basic idea)?
+
+Used for **layout design and alignment** of elements.
+
+---
+
+### 8. What is CSS?
+
+CSS is used to **style HTML elements** (colors, fonts, spacing, layout).
+
+---
+
+### 9. What is the use of img tag?
+
+Used to display images:
+
+```html
+<img src="image.jpg">
+```
+
+---
+
+## 🔹 JavaScript Questions (VERY IMPORTANT)
+
+### 10. What is DOM?
+
+DOM (Document Object Model) allows JavaScript to **access and modify HTML elements**.
+
+---
+
+### 11. What does this function do?
+
+```javascript
+function show(text) {
+  document.getElementById("output").innerHTML = text;
+}
+```
+
+👉 It updates the content of an HTML element dynamically.
+
+---
+
+### 12. What is an event in JavaScript?
+
+An event is an **action like click, hover, submit** that triggers JavaScript code.
+
+Example:
+
+```html
+onclick="show()"
+```
+
+---
+
+### 13. What is the difference between innerHTML and textContent?
+
+* `innerHTML` → supports HTML tags
+* `textContent` → only text
+
+---
+
+## 🔹 Project-Specific Questions (HIGH CHANCE)
+
+### 14. How did you make the website responsive?
+
+Using:
+
+* Bootstrap grid (`col-md-4`, `col-sm-6`)
+* Viewport meta tag
+
+---
+
+### 15. How did you display player achievements?
+
+Using:
+
+* Button click event
+* JavaScript function
+* DOM manipulation
+
+---
+
+### 16. Why are images sometimes not loading?
+
+* Wrong path
+* No internet (if using online links)
+* Server restrictions
+
+---
+
+### 17. What improvements can you make?
+
+* Add **modal popup**
+* Add **carousel**
+* Add **animations**
+* Store data in database
+
+---
+
+## 🔹 Advanced / Bonus Questions (for extra impression)
+
+### 18. What is CDN?
+
+CDN (Content Delivery Network) is used to load libraries like Bootstrap **from the internet for faster access**.
+
+---
+
+### 19. Difference between inline, internal and external CSS?
+
+* Inline → inside tag
+* Internal → inside `<style>`
+* External → separate `.css` file
+
+---
+
+### 20. What is Bootstrap Grid System?
+
+A system of **12 columns** used to create responsive layouts.
+
+---
+
+# 💯 Pro Tip for Viva
+
+If they ask:
+👉 “Explain your project”
+
+Say this confidently:
+
+> “I created a responsive webpage using HTML, CSS, Bootstrap and JavaScript. It includes a navbar, player section with images and dynamic achievement display using JavaScript, rules section, and grand slam schedule. The design is mobile-friendly using Bootstrap grid system.”
+
+---
+
+If you want, I can give you:
+✅ **1-minute perfect viva script**
+✅ OR **diagram-based explanation for extra marks**
+
+Just tell me 👍-->

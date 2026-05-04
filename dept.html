@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Department App</title>
+
+    <!-- Full screen mobile optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <style>
+        /* Full screen layout */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        /* Header/Footer theme */
+        .ui-header, .ui-footer {
+            background: linear-gradient(45deg, #6ec6ff, #a66cff) !important;
+            color: white !important;
+            text-align: center;
+        }
+
+        /* Flexible Grid using CSS */
+        .dept-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        /* Responsive buttons */
+        .dept-btn {
+            flex: 1 1 calc(50% - 10px); /* 2 columns on mobile */
+            text-align: center;
+            padding: 15px;
+            background: #9be6b8;
+            color: white;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Tablet view */
+        @media (min-width: 600px) {
+            .dept-btn {
+                flex: 1 1 calc(33.33% - 10px); /* 3 columns */
+            }
+        }
+
+        /* Desktop view */
+        @media (min-width: 900px) {
+            .dept-btn {
+                flex: 1 1 calc(20% - 10px); /* 5 columns */
+            }
+        }
+
+        /* Card style */
+        .card {
+            background: #f3f8ff;
+            padding: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+<div data-role="page" id="home">
+
+    <div data-role="header">
+        <h1>Departments</h1>
+    </div>
+
+    <div data-role="content">
+
+        <!-- Responsive Grid -->
+        <div class="dept-grid">
+            <a href="#it" class="dept-btn">Information Technology</a>
+            <a href="#comp" class="dept-btn">Computer Engineering</a>
+            <a href="#etc" class="dept-btn">Electronics & Telecommunication</a>
+            <a href="#mech" class="dept-btn">Mechanical Engineering</a>
+            <a href="#elect" class="dept-btn">Electrical Engineering</a>
+        </div>
+
+    </div>
+
+    <div data-role="footer">
+        <h4>© Department App</h4>
+    </div>
+
+</div>
+
+<!-- IT -->
+<div data-role="page" id="it">
+    <div data-role="header"><h1>Information Technology</h1></div>
+    <div data-role="content">
+        <div class="card">
+            <p>Focus: Software, Web Development</p>
+             <p><b>Subjects:</b> DBMS, OS, CN, Web Tech</p>
+            <p><b>Career:</b> Developer, Analyst, IT Engineer</p>
+        </div>
+        <a href="#home" class="ui-btn">Back</a>
+    </div>
+</div>
+
+<!-- COMP -->
+<div data-role="page" id="comp">
+    <div data-role="header"><h1>Computer Engineering</h1></div>
+    <div data-role="content">
+        <div class="card">
+             <p><b>Focus:</b> Programming, Algorithms</p>
+            <p><b>Subjects:</b> Data Structures, AI, ML</p>
+            <p><b>Career:</b> Software Engineer, Data Scientist</p>
+        </div>
+        <a href="#home" class="ui-btn">Back</a>
+    </div>
+</div>
+
+<!-- ETC -->
+<div data-role="page" id="etc">
+    <div data-role="header"><h1>Electronics & Telecommunication</h1></div>
+    <div data-role="content">
+        <div class="card">
+            <p><b>Full Form:</b> Electronics & Telecommunication</p>
+            <p><b>Focus:</b> Communication Systems</p>
+            <p><b>Career:</b> Telecom Engineer</p>
+        </div>
+        <a href="#home" class="ui-btn">Back</a>
+    </div>
+</div>
+
+<!-- MECH -->
+<div data-role="page" id="mech">
+    <div data-role="header"><h1>Mechanical Engineering</h1></div>
+    <div data-role="content">
+        <div class="card">
+             <p><b>Focus:</b> Machines, Design</p>
+            <p><b>Subjects:</b> Thermodynamics, CAD</p>
+            <p><b>Career:</b> Design Engineer</p>
+        </div>
+        <a href="#home" class="ui-btn">Back</a>
+    </div>
+</div>
+
+<!-- ELECT -->
+<div data-role="page" id="elect">
+    <div data-role="header"><h1>Electrical Engineering</h1></div>
+    <div data-role="content">
+        <div class="card">
+             <p><b>Focus:</b> Power Systems</p>
+            <p><b>Subjects:</b> Circuits, Machines</p>
+            <p><b>Career:</b> Electrical Engineer</p>
+        </div>
+        <a href="#home" class="ui-btn">Back</a>
+    </div>
+</div>
+
+</body>
+</html>
+<!--🔷 Q10 Viva Answers (jQuery Mobile)
+1. What is jQuery Mobile?
+
+👉 jQuery Mobile is a framework used to create mobile-friendly web applications using HTML, CSS, and jQuery. It provides ready-made UI components.
+
+2. What is grid system in jQuery Mobile?
+
+👉 Grid system is used to arrange content in columns.
+Example: ui-grid-d creates 5 columns layout.
+
+3. Difference between ui-grid-a and ui-grid-d?
+
+👉
+
+ui-grid-a → 2 columns
+ui-grid-d → 5 columns
+4. What is data-role?
+
+👉 data-role is an attribute used to define UI components like page, header, footer, button.
+
+Example:
+
+<div data-role="page"></div>
+5. How navigation works in jQuery Mobile?
+
+👉 Navigation is done using page id linking.
+
+Example:
+
+<a href="#page2">Go</a>
+
+👉 It loads another page inside same HTML file.-->

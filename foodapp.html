@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food App</title>
+
+    <!-- Mobile Optimization -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- jQuery Mobile CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Custom Styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header & Footer */
+        .ui-header, .ui-footer {
+            background: linear-gradient(45deg, #6ec6ff, #a66cff) !important;
+            color: white !important;
+            text-align: center;
+        }
+
+        /* Buttons */
+        .ui-btn {
+            background: linear-gradient(45deg, #6ec6ff, #a66cff) !important;
+            color: white !important;
+            border: none !important;
+            border-radius: 10px;
+            font-size: 16px;
+        }
+
+        /* Page Content */
+        .ui-content {
+            padding: 15px;
+        }
+
+        /* Card Style */
+        .card {
+            background: #f3f8ff;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Inputs */
+        input, select {
+            border-radius: 8px !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+<div data-role="page" id="home">
+    <div data-role="header">
+        <h1>🍔 Food App</h1>
+    </div>
+
+    <div data-role="content">
+        <div class="card">
+            <h3>Welcome!</h3>
+            <p>Delicious food at your fingertips 😋</p>
+        </div>
+
+        <a href="#menu" data-role="button">View Menu</a>
+        <a href="#order" data-role="button">Place Order</a>
+        <a href="#contact" data-role="button">Contact Us</a>
+    </div>
+
+    <div data-role="footer">
+        <h4>© 2026 Food App</h4>
+    </div>
+</div>
+
+<!-- MENU PAGE -->
+<div data-role="page" id="menu">
+    <div data-role="header">
+        <h1>Menu 🍽️</h1>
+    </div>
+
+    <div data-role="content">
+        <div class="card">🍕 Pizza - ₹200</div>
+        <div class="card">🍔 Burger - ₹150</div>
+        <div class="card">🍟 Fries - ₹100</div>
+        <div class="card">🥤 Cold Drink - ₹50</div>
+
+        <a href="#home" data-role="button">Back</a>
+    </div>
+</div>
+
+<!-- ORDER PAGE -->
+<div data-role="page" id="order">
+    <div data-role="header">
+        <h1>Order 🛒</h1>
+    </div>
+
+    <div data-role="content">
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Select Food:</label>
+            <select>
+                <option>Pizza</option>
+                <option>Burger</option>
+                <option>Fries</option>
+            </select>
+
+            <label>Quantity:</label>
+            <input type="number">
+
+            <input type="submit" value="Order Now">
+        </form>
+
+        <a href="#home" data-role="button">Back</a>
+    </div>
+</div>
+
+<!-- CONTACT PAGE -->
+<div data-role="page" id="contact">
+    <div data-role="header">
+        <h1>Contact 📞</h1>
+    </div>
+
+    <div data-role="content">
+        <div class="card">
+            <p>Email: foodapp@gmail.com</p>
+            <p>Phone: 9876543210</p>
+        </div>
+
+        <a href="#home" data-role="button">Back</a>
+    </div>
+</div>
+
+</body>
+</html>
+/*🧠 1. jQuery vs HTML
+👉 HTML
+
+
+Used to create structure of webpage
+
+
+Defines elements like headings, buttons, forms
+
+
+Example: <button>Click</button>
+
+
+👉 jQuery
+
+
+Used to add behavior (actions) to HTML
+
+
+Makes things interactive (click, hide, show, animate)
+
+
+Example:
+
+
+$("button").click(function(){    alert("Clicked!");});
+✅ Simple line for viva:
+👉 HTML creates the page, jQuery makes it interactive.
+
+⚙️ 2. jQuery vs JavaScript
+👉 JavaScript
+
+
+Main programming language
+
+
+More powerful but requires more code
+
+
+👉 jQuery
+
+
+A library of JavaScript (shortcut)
+
+
+Makes coding easier and shorter
+
+
+Example:
+🔹 JavaScript:
+document.getElementById("demo").innerHTML = "Hello";
+🔹 jQuery:
+$("#demo").text("Hello");
+✅ Viva line:
+👉 jQuery is a simplified version of JavaScript with less code.
+
+📱 3. jQuery Mobile vs Other Frontend Tools
+👉 jQuery Mobile
+
+
+Used to create mobile-friendly websites easily
+
+
+Uses data-role attributes
+
+
+No complex design required
+
+
+👉 Other tools like Bootstrap
+
+
+More modern and responsive
+
+
+Better UI design options
+
+
+Requires more classes and styling
+
+
+👉 React
+
+
+Used for advanced web apps
+
+
+Component-based
+
+
+Faster but harder for beginners
+
+
+
+🔥 Final Comparison Table (easy to remember)
+FeatureHTMLjQueryjQuery MobileBootstrap/ReactPurposeStructureInteractivityMobile UIModern UI / AppsDifficultyEasyEasyEasyMedium–HardCode LengthMoreLessLessMediumUse CaseBasic pagesDynamic actionsMobile sitesAdvanced apps
+
+🎯 Best Viva Answer (short version)
+👉 HTML is used to create the structure of a webpage, while jQuery is used to add interactivity and reduce JavaScript code. jQuery Mobile helps in designing mobile-friendly UI using simple attributes like data-role. Compared to modern tools like Bootstrap and React, jQuery is simpler but less powerful.
+
+If you want, I can also give you a 2-mark, 5-mark, and 10-mark answer format for exams 👍*/
